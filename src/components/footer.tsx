@@ -12,7 +12,7 @@ export function Footer() {
               <BrandMark />
             </Link>
             <p className="max-w-sm text-xs sm:text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-              Digital Growth Consultant, Trainer & Business Coach based in New Delhi.
+              Digital Growth Consultant, Trainer & Business Coach based in Delhi.
               16+ years across media, tech, YouTube & Facebook monetisation, AI content
               workflows, and digital products.
             </p>

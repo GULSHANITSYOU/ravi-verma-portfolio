@@ -68,7 +68,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     period: "2008 – 2019",
     title: "The Engineering & Tech Foundation",
     narrative:
-      "Originally from Jehanabad, Bihar, I moved to Delhi and started working in 2008—beginning at a call centre, progressing to Network Engineering, and spending three years as an Apple Engineer handling both software and hardware. Those early years built my systems-first mindset.",
+      "Based in Delhi, I started working in 2008—beginning at a call centre, progressing to Network Engineering, and spending three years as an Apple Engineer handling both software and hardware. Those early years built my systems-first mindset.",
     highlight: "MCA (JNU, 2014) • Apple Engineer • Network Engineer",
   },
   {
@@ -152,7 +152,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
   {
     slug: "times-now-navbharat",
     title: "Times Now Navbharat",
-    subtitle: "Bennett, Coleman & Co. Ltd (Times Group) • Noida",
+    subtitle: "Bennett, Coleman & Co. Ltd (Times Group)",
     category: "Enterprise Media",
     period: "2022 – 2023",
     impactMetric: "400% Growth • $100K–$150K/mo",
@@ -264,10 +264,10 @@ export const ACCORDION_ENTRIES: AccordionEntry[] = [
     title: "Full Career Timeline (2008 – Present)",
     meta: "16+ YEARS",
     content: [
-      "2025 – Present: Independent Digital Growth Consultant, Trainer & Business Coach (New Delhi).",
-      "Jun 2023 – Mar 2025: Deputy Manager (Video SEO), Jagran New Media / Dainik Jagran (Noida).",
-      "Jan 2022 – May 2023: Assistant Manager, Bennett, Coleman & Co. Ltd / Times Now Navbharat (Noida).",
-      "Dec 2019 – Dec 2021: Senior SEO Executive (YouTube), Zee Media Corporation Ltd / Zee News (Noida).",
+      "2025 – Present: Independent Digital Growth Consultant, Trainer & Business Coach (Delhi).",
+      "Jun 2023 – Mar 2025: Deputy Manager (Video SEO), Jagran New Media / Dainik Jagran.",
+      "Jan 2022 – May 2023: Assistant Manager, Bennett, Coleman & Co. Ltd / Times Now Navbharat.",
+      "Dec 2019 – Dec 2021: Senior SEO Executive (YouTube), Zee Media Corporation Ltd / Zee News.",
       "Mar 2019 – Dec 2019: Digital Marketing Executive, One World News.",
       "2008 – 2019: Call centre executive, Network Engineer, and 3 years as an Apple Engineer (software & hardware).",
     ],
@@ -278,7 +278,7 @@ export const ACCORDION_ENTRIES: AccordionEntry[] = [
     title: "Education & Platform Certifications",
     meta: "VERIFIED CREDENTIALS",
     content: [
-      "MCA — Jaipur National University (JNU), Jaipur (2014).",
+      "MCA — JNU (2014).",
       "Google Ads Video Certification (YouTube Certified, Apr 2024) & Search Advertising.",
       "Meta Create Reels (Jan 2024), HubSpot Academy SEO (Oct 2024), DSIM Digital Marketing.",
       "Meta Verified, YouTube Verified, and Google Verified.",

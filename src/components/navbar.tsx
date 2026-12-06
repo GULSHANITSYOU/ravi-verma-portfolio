@@ -201,7 +201,7 @@ export function Navbar() {
           </nav>
 
           <div className="border-t border-zinc-800 pt-6 font-mono text-xs text-zinc-400">
-            <p>NEW DELHI, IN • CREATOR GROWTH & MONETISATION</p>
+            <p>DELHI • CREATOR GROWTH & MONETISATION</p>
           </div>
         </div>
       )}

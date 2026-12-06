@@ -57,7 +57,7 @@ export default function HomePage() {
                 Creator Growth &amp; Monetisation.
               </h1>
               <p className="max-w-2xl text-base sm:text-xl leading-relaxed text-zinc-600 dark:text-zinc-400">
-                From Jehanabad, Bihar to 16 years in New Delhi—evolving from network
+                Based in Delhi for 16+ years—evolving from network
                 &amp; Apple engineering to leading Video SEO at India&apos;s top media
                 houses, and now partnering with creators to scale audience and revenue.
               </p>
@@ -84,7 +84,7 @@ export default function HomePage() {
             </div>
 
             <div className="flex flex-wrap items-center gap-x-3 gap-y-2 pt-1 font-mono text-xs uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
-              <span>NEW DELHI, IN</span>
+              <span>DELHI</span>
               <span aria-hidden="true">•</span>
               <span>FORMERLY: {MEDIA_HOUSES.join(" · ")}</span>
             </div>
